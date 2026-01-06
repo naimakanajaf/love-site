@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Love ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #ff4d6d, #ff9a9e, #fad0c4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 35px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            max-width: 500px;
+            text-align: center;
+            animation: fadeIn 2s ease;
+        }
+
+        h1 {
+            color: #ff1e56;
+            font-size: 32px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 14px;
+            color: #ff4d6d;
+            font-style: italic;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .heart {
+            position: absolute;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 20px;
+            animation: float 6s infinite ease-in;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) scale(0.8);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-10vh) scale(1.2);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hearts">
+    <div class="heart" style="left:10%">❤️</div>
+    <div class="heart" style="left:30%">💖</div>
+    <div class="heart" style="left:50%">💘</div>
+    <div class="heart" style="left:70%">💕</div>
+    <div class="heart" style="left:90%">❤️</div>
+</div>
+
+<div class="card">
+    <h1>I LOOOVVVEEEE YOUUU ❤️</h1>
+    <p>
+        soooo soooo soooo much 🥺💖<br><br>
+        meri lifeline 💞<br>
+        meri happiness ✨<br>
+        my everything 💘<br>
+        love of my life ❤️<br><br>
+        hamesha rehna apne kuttay paas 🐶😌<br>
+        aur main jaan ke saare nakhre uthane ko tayar hoon 😘💋💋💋💋
+    </p>
+
+    <div class="footer">
+        Created by Najaf (Naima ka) ❤️
+    </div>
+</div>
+
+</body>
+</html>
